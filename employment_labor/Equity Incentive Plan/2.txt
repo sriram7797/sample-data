@@ -1,0 +1,850 @@
+AMENDED AND RESTATED
+ 
+DEMAND MEDIA, INC.
+ 
+2006 EQUITY INCENTIVE PLAN
+ 
+
+
+
+
+
+ 
+TABLE OF CONTENTS
+ 
+
+
+
+ 
+
+
+ 
+
+
+Page
+
+
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+1.
+
+
+PURPOSES OF THE PLAN
+
+
+1
+
+
+
+
+2.
+
+
+DEFINITIONS
+
+
+1
+
+
+
+
+3.
+
+
+STOCK SUBJECT TO THE PLAN
+
+
+5
+
+
+
+
+4.
+
+
+ADMINISTRATION OF THE PLAN
+
+
+6
+
+
+
+
+5.
+
+
+ELIGIBILITY
+
+
+7
+
+
+
+
+6.
+
+
+LIMITATIONS
+
+
+8
+
+
+
+
+7.
+
+
+TERM OF PLAN
+
+
+9
+
+
+
+
+8.
+
+
+TERM OF OPTION
+
+
+9
+
+
+
+
+9.
+
+
+OPTION EXERCISE PRICE AND CONSIDERATION
+
+
+9
+
+
+
+
+10.
+
+
+EXERCISE OF OPTION
+
+
+10
+
+
+
+
+11.
+
+
+NON-TRANSFERABILITY OF OPTIONS AND STOCK PURCHASE RIGHTS
+
+
+13
+
+
+
+
+12.
+
+
+NO RIGHTS AS STOCKHOLDERS
+
+
+14
+
+
+
+
+13.
+
+
+STOCK PURCHASE RIGHTS
+
+
+14
+
+
+
+
+14.
+
+
+ADJUSTMENTS UPON CHANGES IN CAPITALIZATION, MERGER OR ASSET SALE
+
+
+15
+
+
+
+
+15.
+
+
+TIME OF GRANTING OPTIONS AND STOCK PURCHASE RIGHTS
+
+
+17
+
+
+
+
+16.
+
+
+AMENDMENT AND TERMINATION OF THE PLAN
+
+
+17
+
+
+
+
+17.
+
+
+STOCKHOLDER APPROVAL
+
+
+18
+
+
+
+
+18.
+
+
+INABILITY TO OBTAIN AUTHORITY
+
+
+18
+
+
+
+
+19.
+
+
+RESERVATION OF SHARES
+
+
+18
+
+
+
+
+20.
+
+
+INFORMATION TO HOLDERS OF OPTIONS
+
+
+18
+
+
+
+
+21.
+
+
+REPURCHASE PROVISIONS
+
+
+19
+
+
+
+
+22.
+
+
+PARTICIPANT REPRESENTATIONS
+
+
+19
+
+
+
+
+23.
+
+
+CODE SECTION 409A
+
+
+19
+
+
+
+
+24.
+
+
+GOVERNING LAW
+
+
+20
+
+
+
+
+25.
+
+
+RESTRICTIONS ON SHARES
+
+
+20
+
+
+
+
+26.
+
+
+LOCK-UP AGREEMENT
+
+
+20
+
+
+
+
+27.
+
+
+SEVERABILITY
+
+
+20
+
+
+
+ 
+
+
+
+
+
+ 
+AMENDED AND RESTATED DEMAND MEDIA, INC.
+ 
+2006 EQUITY INCENTIVE PLAN
+ 
+Amended and Restated as of June 26, 2008
+ 
+1.               Purposes of the Plan.  The purposes of the Amended and Restated Demand Media, Inc. 2006 Equity Incentive Plan are to attract and retain the best available personnel for positions of substantial responsibility, to provide additional incentives to Employees, Directors and Consultants and to promote the success of the Company's business.  This Amended and Restated Demand Media, Inc. 2006 Equity Incentive Plan amends and restates in its entirety the Original Plan.  Options granted under the Plan may be Incentive Stock Options or Non-Qualified Stock Options, as determined by the Administrator at the time of grant.  Stock Purchase Rights may also be granted under the Plan.
+ 
+2.               Definitions.  As used herein, the following definitions shall apply:
+ 
+(a)                                  "Administrator" means the Board or the Committee, as applicable, responsible for conducting the general administration of the Plan in accordance with Section 4 hereof; provided, that in the case of the administration of the Plan with respect to awards granted to Independent Directors, the term "Administrator" shall refer to the Board.
+ 
+(b)                                 "Applicable Laws" means the requirements relating to the administration of stock option plans under U.S. state corporate laws, U.S. federal and state securities laws, the Code, any stock exchange or quotation system on which the Common Stock is listed or quoted and the applicable laws of any foreign country or jurisdiction where Options or Stock Purchase Rights are granted under the Plan.
+ 
+(c)                                  "Board" means the Board of Directors of the Company.
+ 
+(d)                                 "Cause," with respect to any Holder, means "Cause" as defined in such Holder's employment agreement with the Company if such an agreement exists and contains a definition of Cause, or, if no such agreement exists or such agreement does not contain a definition of Cause, then Cause means (i) the Holder's unauthorized use or disclosure of confidential information or trade secrets of the Company or any other material breach of a written agreement between the Holder and the Company, including without limitation a material breach of any employment or confidentiality agreement; (ii) the Holder's indictment for, or the entry of a plea of guilty or nolo contendere by the Holder to, a felony under the laws of the United States or any state thereof or any crime involving dishonesty or moral turpitude; (iii) the Holder's gross negligence or willful misconduct or the Holder's willful or repeated failure or refusal to substantially perform assigned duties after receiving notification thereof from the Company; (iv) any act of fraud, embezzlement, material misappropriation or dishonesty committed by the Holder against the Company; or (v) any acts, omissions or statements by a Holder which the Company reasonably determines to be materially detrimental or damaging to the reputation, operations, prospects or business relations of the Company.
+ 
+
+
+
+
+
+ 
+(e)                                  "Change of Control" means any of the following transactions:  (a) the sale of all or substantially all of the assets of the Company and its Subsidiaries to another person or entity (other than to a Subsidiary of the Company); (b) any merger or consolidation of the Company into or with another corporation or entity in which holders of the capital stock of the Company immediately prior to the consummation of the transaction hold, directly or indirectly, immediately following the consummation of the transaction, less than 50% of the capital stock in the surviving entity in such transaction; or (c) any other transaction, including the sale by the Company of new shares of its capital stock or a transfer of existing shares of capital stock of the Company, the result of which is that a third party not an affiliate of the Company or its stockholders (or group of third parties not an affiliate of the Company or its stockholders) acquires or holds capital stock of the Company representing a majority of the Company's outstanding voting power.  Notwithstanding the foregoing, prior to the Public Trading Date, no transaction or series of substantially contemporaneous transactions shall constitute a Change of Control if (i) the capital stockholders of the Company immediately prior to such transaction(s) continue, immediately after such transaction(s), (A) to own, directly or indirectly, thirty percent (30%) or more of the voting power of the surviving entity, and (B) to continue to have the right to designate a majority of the members of the Board of Directors of the surviving entity, (ii) the Company's Chief Executive Officer immediately prior to such transaction(s) continues to serve the surviving entity (or, if the surviving entity is a wholly owned subsidiary of a parent company, to serve the highest parent company in the chain of wholly owned subsidiaries) in such office after the consummation of the transaction(s), and (iii) the executive officers of the Company (executive vice president or higher) immediately prior to such transaction(s) continue to constitute a majority of the executive officers of the surviving entity (or, if the surviving entity is a wholly owned subsidiary of a parent company, to constitute a majority of the executive officers of the highest parent company in the chain of wholly owned subsidiaries) after the consummation of such transaction(s).
+ 
+(f)                                    "Code" means the Internal Revenue Code of 1986, as amended, or any successor statute or statutes thereto, including any regulations and other official guidance promulgated under any such statute.  Reference to any particular section of the Code shall include any successor section.
+ 
+(g)                                 "Committee" means a committee appointed by the Board in accordance with Section 4 hereof.
+ 
+(h)                                 "Common Stock" means the common stock of the Company, par value $0.0001.
+ 
+(i)                                     "Company" means Demand Media, Inc., a Delaware corporation.
+ 
+(j)                                     "Consultant" means any consultant or advisor if: (i) the consultant or adviser renders bona fide services to the Company or any Parent or Subsidiary of the Company; (ii) the services rendered by the consultant or advisor are not in connection with the offer or sale of securities in a capital-raising transaction and do not directly or indirectly promote or maintain a market for the Company's securities; and (iii) the consultant or
+ 
+2
+
+
+
+
+
+ 
+advisor is a natural person who has contracted directly with the Company or any Parent or Subsidiary of the Company to render such services.
+ 
+(k)                                  "Director" means a member of the Board.
+ 
+(l)                                     "Employee" means any person, including an Officer or Director, who is an employee (as defined in accordance with Section 3401(c) of the Code) of the Company or any Parent or Subsidiary of the Company.  A Service Provider shall not cease to be an Employee in the case of (i) any leave of absence approved by the Company or (ii) transfers between locations of the Company or between the Company, its Parent, any Subsidiary, or any successor.  For purposes of Incentive Stock Options, no such leave of absence may exceed ninety (90) days, unless reemployment upon expiration of such leave is guaranteed by statute or contract.  Neither service as a Director nor payment of a director's fee by the Company shall be sufficient, by itself, to constitute "employment" by the Company.
+ 
+(m)                               "Exchange Act" means the Securities Exchange Act of 1934, as amended, or any successor statute or statutes thereto, including any rules and other official guidance promulgated under any such statute.  Reference to any particular section of the Exchange Act shall include any successor section.
+ 
+(n)                                 "Fair Market Value" means, as of any date, the value of a share of Common Stock determined as follows:
+ 
+(i)                                     If the Common Stock is listed on any established stock exchange, the Fair Market Value shall be the closing sales price of a share of Common Stock, as reported in the Wall Street Journal (or such other source as the Administrator deems reliable) for such date or, if no sale occurred on such date, the first trading date immediately prior to such date during which a sale occurred;
+ 
+(ii)                                  If the Common Stock is regularly quoted by a recognized securities dealer but selling prices are not reported, the Fair Market Value shall be the mean between the high bid and low asked prices for a share of the Common Stock on such date or, if no sale occurred on such date, the first date immediately prior to such date on which bid and asked prices, as applicable, are reported by such quotation system; or
+ 
+(iii)                               In the absence of an established market for the Common Stock, the Fair Market Value shall be determined in good faith by the Administrator.
+ 
+(o)                                 "Holder" means a person who has been granted or awarded an Option or Stock Purchase Right or who holds Shares acquired pursuant to the exercise of an Option or Stock Purchase Right.
+ 
+(p)                                 "Incentive Stock Option" means an Option intended to qualify as an incentive stock option within the meaning of Section 422 of the Code and which is designated as an Incentive Stock Option by the Administrator.
+ 
+(q)                                 "Independent Director" means a Director who is not an Employee of the Company.
+ 
+3
+
+
+
+
+
+ 
+(r)                                    "Non-Qualified Stock Option" means an Option (or portion thereof) that is not designated as an Incentive Stock Option by the Administrator, or which is designated as an Incentive Stock Option by the Administrator but fails to qualify as an incentive stock option within the meaning of Section 422 of the Code.
+ 
+(s)                                  "Officer" means a person who is an officer of the Company within the meaning of Section 16 of the Exchange Act and the rules and regulations promulgated thereunder.
+ 
+(t)                                    "Option" means a stock option granted pursuant to the Plan.
+ 
+(u)                                 "Option Agreement" means a written agreement between the Company and a Holder evidencing the terms and conditions of an individual Option grant.  All Option Agreements are subject to the terms and conditions of the Plan.
+ 
+(v)                                 "Original Plan" means the Demand Media, Inc. 2006 Equity Incentive Plan (as amended prior to the date of this Plan) which was initially adopted by the Board on April 18, 2006 and approved by the Company's stockholders on April 26, 2006.
+ 
+(w)                               "Parent" means any corporation, whether now or hereafter existing (other than the Company), in an unbroken chain of corporations ending with the Company if each of the corporations other than the last corporation in the unbroken chain owns stock possessing more than fifty percent of the total combined voting power of all classes of stock in one of the other corporations in such chain.
+ 
+(x)                                   "Plan" means this Amended and Restated Demand Media, Inc. 2006 Equity Incentive Plan.
+ 
+(y)                                 "Public Trading Date" means the first date upon which Common Stock of the Company is listed (or approved for listing) upon notice of issuance on any securities exchange or designated (or approved for designation) upon notice of issuance as a national market security on an interdealer quotation system.
+ 
+(z)                                   "Restricted Stock" means Shares acquired pursuant to the exercise of an unvested Option in accordance with Section 10(i) hereof or pursuant to a Stock Purchase Right granted under Section 13 hereof.
+ 
+(aa)                            "Restricted Stock Purchase Agreement" means a written agreement between the Company and a Holder evidencing the terms and conditions of the issuance of Restricted Stock.  All Restricted Stock Purchase Agreements are subject to the terms and conditions of the Plan.
+ 
+(bb)                          "Rule 16b-3" means that certain Rule 16b-3 under the Exchange Act, as such Rule may be amended from time to time.
+ 
+(cc)                            "Securities Act" means the Securities Act of 1933, as amended, or any successor statute or statutes thereto, including any rules and other official guidance
+ 
+4
+
+
+
+
+
+ 
+promulgated under any such statute.  Reference to any particular section of the Securities Act shall include any successor section.
+ 
+(dd)                          "Service Provider" means an Employee, Director or Consultant.  The Administrator, in its sole discretion, shall determine the effect of all matters and questions relating to an individual's status as a Service Provider for purposes of the Plan, including without limitation, the question of whether and when an individual ceases to be a Service Provider, whether an individual ceases to be a Service Provider where the Service Provider changes classification between Employee, Director and/or Consultant, or where there is a simultaneous reemployment or continuing employment, directorship or consultancy of such individual by the Company or any Subsidiary or Parent, and whether any particular leave of absence constitutes a termination of an individual's status as a Service Provider.
+ 
+(ee)                            "Share" means a share of Common Stock, as may be adjusted in accordance with Section 14 hereof.
+ 
+(ff)                                "Stock Purchase Right" means a right to purchase Common Stock pursuant to Section 13 hereof.
+ 
+(gg)                          "Stock Restriction Agreement" means an agreement other than an Option Agreement (including any related exercise notice) or Restricted Stock Purchase Agreement that provides for any of the restrictions described in Section 25 below.
+ 
+(hh)                          "Subsidiary" means any corporation, whether now or hereafter existing (other than the Company), in an unbroken chain of corporations beginning with the Company if each of the corporations other than the last corporation in the unbroken chain owns stock possessing more than fifty percent of the total combined voting power of all classes of stock in one of the other corporations in such chain.
+ 
+3.               Stock Subject to the Plan.  Subject to the provisions of Section 14 hereof, the shares of stock subject to Options or Stock Purchase Rights shall be shares of Common Stock.  Subject to the provisions of Section 14 hereof, the maximum aggregate number of Shares which may be issued upon exercise of such Options or Stock Purchase Rights is 45,000,000 Shares.  Shares issued upon exercise of Options or Stock Purchase Rights may be authorized but unissued, or reacquired Common Stock.  Subject to the limitations of this Section 3, if an Option or Stock Purchase Right expires or becomes unexercisable without having been exercised in full, the unpurchased Shares which were subject thereto shall become available for future grant or sale under the Plan (unless the Plan has terminated).  Subject to the limitations of this Section 3, Shares which are delivered by the Holder or withheld by the Company upon the exercise of an Option or Stock Purchase Right under the Plan, in payment of the exercise price thereof or tax withholding thereon, may again be optioned, granted or awarded hereunder.  If Shares of Restricted Stock are repurchased by the Company at their original purchase price, such Shares shall become available for future grant under the Plan.  Notwithstanding the provisions of this Section 3, no Shares may again be optioned, granted or awarded if such action would cause an Incentive Stock Option to fail to qualify as an Incentive Stock Option under Section 422 of the Code.
+ 
+5
+
+
+
+
+
+ 
+4.               Administration of the Plan.
+ 
+(a)                                  Administrator.  Unless and until the Board delegates administration to a Committee as set forth below, the Plan shall be administered by the Board.  The Board may delegate administration of the Plan to a Committee or Committees of one or more members of the Board, and the term "Committee" shall refer to any person or persons to whom such authority has been delegated.  If administration is delegated to a Committee, the Committee shall have, in connection with the administration of the Plan, the powers theretofore possessed by the Board, including the power to delegate to a subcommittee any of the administrative powers the Committee is authorized to exercise (and references in this Plan to the Board shall thereafter be to the Committee or subcommittee), subject, however, to such resolutions, not inconsistent with the provisions of the Plan, as may be adopted from time to time by the Board.  Notwithstanding the foregoing, however, from and after the Public Trading Date, a Committee of the Board shall administer the Plan and the Committee shall consist solely of two or more Independent Directors each of whom is both an "outside director," within the meaning of Section 162(m) of the Code, and a "non-employee director" within the meaning of Rule 16b-3, and qualifies as "independent" within the meaning of any applicable stock exchange listing requirements.  Within the scope of its authority, the Board or the Committee may (i) delegate to a committee of one or more members of the Board who are not "outside directors" within the meaning of Section 162(m) of the Code, the authority to grant awards under the Plan to eligible persons who are either (1) not then "covered employees," within the meaning of Section 162(m) of the Code and are not expected to be "covered employees" at the time of recognition of income resulting from such award or (2) not persons with respect to whom the Company wishes to comply with Section 162(m) of the Code and/or (ii) delegate to a committee of one or more members of the Board who are not "non-employee directors," within the meaning of Rule 16b-3, the authority to grant awards under the Plan to eligible persons who are not then subject to Section 16 of the Exchange Act.  The Board may abolish the Committee at any time and revest in the Board the administration of the Plan.  Appointment of Committee members shall be effective upon acceptance of appointment. Committee members may resign at any time by delivering written notice to the Board.  Vacancies in the Committee may only be filled by the Board.  Notwithstanding the foregoing, the full Board, acting by a majority of its members in office, shall conduct the general administration of the Plan with respect to Options or Restricted Stock granted to Independent Directors.
+ 
+(b)                                 Powers of the Administrator.  Subject to the provisions of the Plan and the specific duties delegated by the Board to such Committee, and subject to the approval of any relevant authorities, the Administrator shall have the authority in its sole discretion:
+ 
+(i)                                     to determine the Fair Market Value;
+ 
+(ii)                                  to select the Service Providers to whom Options and Stock Purchase Rights may from time to time be granted hereunder;
+ 
+(iii)                               to determine the number of Shares to be covered by each such award granted hereunder;
+ 
+6
+
+
+
+
+
+ 
+(iv)                              to approve forms of agreement for use under the Plan;
+ 
+(v)                                 to determine the terms and conditions of any Option or Stock Purchase Right granted hereunder (such terms and conditions include, but are not limited to, the exercise price, the time or times when Options or Stock Purchase Rights may vest or be exercised (which may be based on performance criteria), any vesting acceleration or waiver of forfeiture restrictions, and any restriction or limitation regarding any Option or Stock Purchase Right or the Common Stock relating thereto, based in each case on such factors as the Administrator, in its sole discretion, shall determine);
+ 
+(vi)                              to determine whether to offer to buyout a previously granted Option as provided in subsection 10(j) and to determine the terms and conditions of such offer and buyout (including whether payment is to be made in cash or Shares);
+ 
+(vii)                           to prescribe, amend and rescind rules and regulations relating to the Plan, including rules and regulations relating to sub-plans established for the purpose of qualifying for preferred tax treatment under foreign tax laws;
+ 
+(viii)                        to allow Holders to satisfy withholding tax obligations by electing to have the Company withhold from the Shares to be issued upon exercise of an Option or Stock Purchase Right that number of Shares having a Fair Market Value equal to the minimum amount required to be withheld based on the statutory withholding rates for federal and state tax purposes that apply to supplemental taxable income.  The Fair Market Value of the Shares to be withheld shall be determined on the date that the amount of tax to be withheld is to be determined.  All elections by Holders to have Shares withheld for this purpose shall be made in such form and under such conditions as the Administrator may deem necessary or advisable;
+ 
+(ix)                                to amend the Plan or any Option or Stock Purchase Right granted under the Plan as provided in Section 16 hereof; and
+ 
+(x)                                   to construe and interpret the terms of the Plan and awards granted pursuant to the Plan and to exercise such powers and perform such acts as the Administrator deems necessary or desirable to promote the best interests of the Company which are not in conflict with the provisions of the Plan.
+ 
+(c)                                  Effect of Administrator's Decision.  All decisions, determinations and interpretations of the Administrator shall be final and binding on all Holders.
+ 
+5.               Eligibility.
+ 
+(a)                                  Non-Qualified Stock Options and Stock Purchase Rights may be granted to Service Providers.  Incentive Stock Options may be granted only to Employees of the Company or of a "parent corporation" or "subsidiary corporation" thereof within the meaning of Section 424(e) and 424(f), respectively, of the Code.  If otherwise eligible, a Service Provider who has been granted an Option or Stock Purchase Right may be granted additional Options or Stock Purchase Rights.
+ 
+7
+
+
+
+
+
+ 
+(b)                                 In order to assure the viability of awards granted to Service Providers in foreign countries, the Administrator may provide for such special terms as it may consider necessary or appropriate to accommodate differences in local law, tax policy, or custom.  Moreover, the Administrator may approve such supplements to, or amendments, restatements, or alternative versions of, the Plan as it may consider necessary or appropriate for such purposes without thereby affecting the terms of the Plan as in effect for any other purpose; provided, that no such supplements, amendments, restatements, or alternative versions shall increase the share limitations contained in Sections 3 and 6(c) of the Plan.
+ 
+6.               Limitations.
+ 
+(a)                                  Each Option shall be designated by the Administrator in the applicable Option Agreement as either an Incentive Stock Option or a Non-Qualified Stock Option.  However, notwithstanding such designations, to the extent that the aggregate Fair Market Value of Shares subject to a Holder's Incentive Stock Options and other incentive stock options granted by the Company or any "parent corporation" or "subsidiary corporation" thereof within the meaning of Section 424(e) and 424(f), respectively, of the Code, which become exercisable for the first time during any calendar year (under all plans of the Company or any "parent corporation" or "subsidiary corporation" thereof within the meaning of Section 424(e) and 424(f), respectively, of the Code) exceeds $100,000, such excess Options or other options shall be treated as Non-Qualified Stock Options.  For purposes of this Section 6(a), Incentive Stock Options shall be taken into account in the order in which they were granted, and the Fair Market Value of the Shares shall be determined as of the time of grant.
+ 
+(b)                                 Neither the Plan, any Option nor any Stock Purchase Right shall confer upon a Service Provider any right with respect to continuing the Service Provider's employment, directorship or consulting relationship with the Company, nor shall they interfere in any way with the Service Provider's right or the Company's right to terminate such employment, directorship or consulting relationship at any time, with or without Cause.
+ 
+(c)                                  No Service Provider shall be granted, in any calendar year, Options or Stock Purchase Rights to purchase more than 10,000,000 Shares (subject to adjustment as provided in Section 14 hereof); provided, that the foregoing limitation shall not apply prior to the Public Trading Date and, following the Public Trading Date, the foregoing limitation shall not apply until the earliest of: (i) the first material modification of the Plan (including any increase in the number of shares reserved for issuance under the Plan in accordance with Section 3 hereof); (ii) the issuance of all of the shares of Common Stock reserved for issuance under the Plan; (iii) the expiration of the Plan; (iv) the first meeting of stockholders at which Directors of the Company are to be elected that occurs after the close of the third calendar year following the calendar year in which occurred the first registration of an equity security of the Company under Section 12 of the Exchange Act; or (v) such other date required by Section 162(m) of the Code and the rules and regulations promulgated thereunder.  The foregoing limitation shall be adjusted proportionately in connection with any change in the Company's capitalization as described in Section 14 hereof.  For purposes of this Section 6(c), if an Option is canceled in the same calendar year it was granted (other
+ 
+8
+
+
+
+
+
+ 
+than in connection with a transaction described in Section 14 hereof), the canceled Option will be counted against the limit set forth in this Section 6(c).  For this purpose, if the exercise price of an Option is reduced, the transaction shall be treated as a cancellation of the Option and the grant of a new Option.
+ 
+7.               Term of Plan.  The Plan, as amended and restated, shall become effective upon (i) its adoption by the Board and (ii) its approval by stockholders in accordance with the requirements of Section 422(b)(1) of the Code, and shall continue in effect until it is terminated under Section 16 hereof.  Prior to the effectiveness of this Plan, the Original Plan shall remain in effect.  No Options or Stock Purchase Rights may be issued under the Plan after the tenth (10th) anniversary of the earlier of (i) the date upon which the Plan, as amended and restated, is adopted by the Board or (ii) the date the Plan, as amended and restated, is approved by the stockholders.
+ 
+8.               Term of Option.  The term of each Option shall be stated in the Option Agreement; provided, that the term shall be no more than ten (10) years from the date of grant thereof.  In the case of an Incentive Stock Option granted to a Holder who, at the time the Option is granted, owns (or is treated as owning under Section 424 of the Code) stock representing more than ten percent (10%) of the voting power of all classes of stock of the Company or any "parent corporation" or "subsidiary corporation" thereof within the meaning of Section 424(e) and 424(f), respectively, of the Code, the term of the Option shall be no more than five (5) years from the date of grant or such shorter term as may be provided in the Option Agreement.
+ 
+9.               Option Exercise Price and Consideration.
+ 
+(a)                                  The per share exercise price for the Shares to be issued upon exercise of an Option shall not be less than 100% of the Fair Market Value on the date of grant (or, with respect to Incentive Stock Options or to the extent required to comply with Applicable Law, in the case of an Option granted to a Service Provider who, at the time of grant of such Option, owns stock representing more than 10% of the voting power of all classes of stock of the Company or any "parent corporation" or "subsidiary corporation" thereof within the meaning of Section 424(e) and 424(f), respectively, of the Code, the per share exercise price shall not be less than 110% of the Fair Market Value on the date of grant).  Notwithstanding the foregoing, Options may be granted with a per share exercise price other than as required above pursuant to a merger or other corporate transaction approved by the Board, provided, that no alternative exercise price shall be substituted to the extent that any such substitution would cause (i) any Options to constitute "nonqualified deferred compensation" within the meaning of Code Section 409A, or (ii) any Incentive Stock Options to cease to qualify as Incentive Stock Options.
+ 
+(b)                                 The consideration to be paid for the Shares to be issued upon exercise of an Option, including the method of payment, shall be determined by the Administrator.  Such consideration may consist of (1) cash, (2) check, (3) with the consent of the Administrator, a full recourse promissory note bearing interest (at no less than such rate as is a market rate of interest and which then precludes the imputation of interest under the Code), payable upon such terms as may be prescribed by the Administrator and structured to comply with Applicable Laws, (4) with the consent of the Administrator, shares of Common Stock, duly endorsed for transfer to the Company, which have been held for such period of
+ 
+9
+
+
+
+
+
+ 
+time as may be required by the Administrator in order to avoid adverse accounting consequences to the Company and having a Fair Market Value on the date of delivery equal to the aggregate exercise price of the Option or exercised portion thereof, (5) with the consent of the Administrator, surrendered Shares then issuable upon exercise of the Option having a Fair Market Value on the date of exercise equal to the aggregate exercise price of the Option or exercised portion thereof, (6) with the consent of the Administrator, property of any kind which constitutes good and valuable consideration, (7) with the consent of the Administrator, delivery of a notice that the Holder has placed a market sell order with a broker with respect to Shares then issuable upon exercise of the Options and that the broker has been directed to pay a sufficient portion of the net proceeds of the sale to the Company in satisfaction of the Option exercise price, provided, that payment of such proceeds is then made to the Company upon settlement of such sale, or (8) with the consent of the Administrator, any combination of the foregoing methods of payment.  Notwithstanding any other provision of the Plan to the contrary, after the Public Trading Date, no Participant who is a Director or an "executive officer" of the Company within the meaning of Section 13(k) of the Exchange Act shall be permitted to pay the exercise price of an Option, or continue any extension of credit with respect to the exercise price of an Option, with a loan from the Company or a loan arranged by the Company in violation of Section 13(k) of the Exchange Act.
+ 
+10.         Exercise of Option.
+ 
+(a)                                  Vesting; Fractional Exercises.  Options granted hereunder shall become vested and exercisable according to the terms hereof at such times and under such conditions as determined by the Administrator and set forth in the Option Agreement.  An Option may not be exercised for a fraction of a Share.
+ 
+(b)                                 Deliveries upon Exercise.  All or a portion of an exercisable Option shall be deemed exercised upon delivery of all of the following to the Secretary of the Company or his or her office:
+ 
+(i)                                     A written or electronic notice complying with the applicable rules established by the Administrator stating that the Option, or a portion thereof, is exercised.  The notice shall be signed by the Holder or other person then entitled to exercise the Option or such portion of the Option;
+ 
+(ii)                                  Such representations and documents as the Administrator, in its sole discretion, deems necessary or advisable to effect compliance with Applicable Laws.  The Administrator may, in its sole discretion, also take whatever additional actions it deems appropriate to effect such compliance, including, without limitation, placing legends on share certificates and issuing stop transfer notices to agents and registrars;
+ 
+(iii)                               Upon the exercise of all or a portion of an unvested Option pursuant to Section 10(i) below, a Restricted Stock Purchase Agreement in a form determined by the Administrator and signed by the Holder or other person then entitled to exercise the Option or such portion of the Option; and
+ 
+10
+
+
+
+
+
+ 
+(iv)                              In the event that the Option shall be exercised pursuant to Section 10(g) below by any person or persons other than the Holder, appropriate proof of the right of such person or persons to exercise the Option, as determined in the sole discretion of the Administrator.
+ 
+(c)                                  Conditions to Delivery of Share Certificates.  The Company shall not be required to issue or deliver any certificate or certificates for Shares purchased upon the exercise of any Option or portion thereof prior to fulfillment of all of the following conditions:
+ 
+(i)                                     The admission of such Shares to listing on all stock exchanges on which such class of stock is then listed;
+ 
+(ii)                                  The completion of any registration or other qualification of such Shares under any state or federal law, or under the rulings or regulations of the Securities and Exchange Commission or any other governmental regulatory body which the Administrator shall, in its sole discretion, deem necessary or advisable;
+ 
+(iii)                               The obtaining of any approval or other clearance from any domestic or foreign governmental agency which the Administrator shall, in its sole discretion, determine to be necessary or advisable;
+ 
+(iv)                              The lapse of such reasonable period of time following the exercise of the Option as the Administrator may establish from time to time for reasons of administrative convenience;
+ 
+(v)                                 The receipt by the Company of full payment for such Shares, including payment of any applicable withholding tax, which in the sole discretion of the Administrator may be in the form of consideration used by the Holder to pay for such Shares under Section 9(b) hereof, subject to Section 4(b)(viii) hereof; and
+ 
+(vi)                              The Holder's consent to such terms and conditions and execution of any agreements as the Administrator may require pursuant to Section 25 below.
+ 
+(d)                                 Termination of Relationship as a Service Provider.  If a Holder ceases to be a Service Provider other than by reason of a termination by the Company for Cause or the Holder's disability or death, such Holder may exercise his or her Option within such period of time as is specified in the applicable Option Agreement to the extent that the Option is vested on the date of termination (taking into consideration any vesting that may occur in connection with such termination); provided, that to the extent required by Applicable Law, prior to the Public Trading Date, such period of time shall not be less than thirty (30) days (but in no event later than the expiration of the term of the Option as set forth in the Option Agreement).  In the absence of a specified time in the Option Agreement, the Option shall remain exercisable for thirty (30) days following the date of the Holder's termination.  If, on the date of termination, the Holder is not vested as to his or her entire Option (taking into consideration any vesting that may occur in connection with such termination), the Shares covered by the unvested portion of the Option shall immediately cease to be issuable under the Option and shall again become available for issuance under
+ 
+11
+
+
+
+
+
+ 
+the Plan.  If, after termination, the Holder does not exercise his or her Option within the time period specified herein, the Option shall terminate, and the Shares covered by such Option shall again become available for issuance under the Plan.
+ 
+(e)                                  Termination for Cause.  If a Holder ceases to be a Service Provider by reason of a termination by the Company for Cause, the Option shall terminate upon the date of the Holder's termination by the Company for Cause, regardless of whether the Option is then vested and/or exercisable with respect to any Shares.
+ 
+(f)                                    Disability of Holder.  If a Holder ceases to be a Service Provider as a result of the Holder's disability, the Holder may exercise his or her Option within such period of time as is specified in the applicable Option Agreement to the extent that the Option is vested on the date of termination (taking into consideration any vesting that may occur in connection with such termination); provided, that to the extent required by Applicable Law, prior to the Public Trading Date, such period of time shall not be less than six (6) months (but in no event later than the expiration of the term of such Option as set forth in the Option Agreement).  In the absence of a specified time in the Option Agreement, the Option shall remain exercisable for twelve (12) months following the date of the Holder's termination.  In the case of an Incentive Stock Option, if such disability is not a "disability" as such term is defined in Section 22(e)(3) of the Code, such Incentive Stock Option shall automatically cease to be treated as an Incentive Stock Option and shall be treated for tax purposes as a Non-Qualified Stock Option from and after the date which is three (3) months and one (1) day following the date of such termination.  If, on the date of termination, the Holder is not vested as to his or her entire Option (taking into consideration any vesting that may occur in connection with such termination), the Shares covered by the unvested portion of the Option shall immediately cease to be issuable under the Option and shall again become available for issuance under the Plan.  If, after termination, the Holder does not exercise his or her Option within the time specified herein, the Option shall terminate, and the Shares covered by such Option shall again become available for issuance under the Plan.
+ 
+(g)                                 Death of Holder.  If a Holder dies while a Service Provider, the Option may be exercised within such period of time as is specified in the applicable Option Agreement to the extent that the Option is vested on the date of death (taking into consideration any vesting that may occur in connection with such termination); provided, that to the extent required by Applicable Law, prior to the Public Trading Date, such period of time shall not be less than six (6) months (but in no event later than the expiration of the term of such Option as set forth in the Option Agreement), by the Holder's estate or by a person who acquires the right to exercise the Option by bequest or inheritance in accordance with Section 11 below, but only to the extent that the Option is vested on the date of death (taking into consideration any vesting that may occur in connection with such termination).  In the absence of a specified time in the Option Agreement, the Option shall remain exercisable for twelve (12) months following the date of the Holder's termination.  If, at the time of death, the Holder is not vested as to his or her entire Option, the Shares covered by the unvested portion of the Option shall immediately cease to be issuable under the Option and shall again become available for issuance under the Plan.  Subject to Section 11 below, the Option may be exercised by the executor or administrator of the Holder's estate or, if
+ 
+12
+
+
+
+
+
+ 
+none, by the person(s) entitled to exercise the Option under the Holder's will or the laws of descent or distribution.  If the Option is not so exercised within the time specified herein, the Option shall terminate, and the Shares covered by such Option shall again become available for issuance under the Plan.
+ 
+(h)                                 Extension of Exercisability.  The Administrator may provide in a Holder's Option Agreement that if the exercise of the Option following the termination of the Holder's status as a Service Provider or the Holder's tender of already-owned Shares or the sale of Shares pursuant to a "cashless exercise" in connection with such exercise would violate applicable federal or state securities laws, then the Option shall not terminate until the earlier to occur of (i) the expiration of the term of the Option or (ii) the expiration of a period of three (3) months immediately following the first date on which the exercise of the Option (or such tender of already-owned Shares or sale of Shares pursuant to a "cashless exercise") would not be in violation of such securities laws, as determined by the Administrator.
+ 
+(i)                                     Early Exercisability.  The Administrator may provide in the terms of a Holder's Option Agreement that the Holder may, at any time before the Holder's status as a Service Provider terminates, exercise the Option in whole or in part prior to the full vesting of the Option; provided, that subject to Section 21 hereof, Shares acquired upon exercise of an Option which has not fully vested may be subject to any forfeiture, transfer or other restrictions as the Administrator may determine in its sole discretion.
+ 
+(j)                                     Buyout Provision.  The Administrator may at any time offer to buyout for a payment in cash or Shares, an Option previously granted, based on such terms and conditions as the Administrator shall, in its sole discretion, establish and communicate to the Holder at the time that such offer is made.
+ 
+11.         Non-Transferability of Options and Stock Purchase Rights.  Options, Stock Purchase Rights and, prior to exercise, the Shares underlying Options or Stock Purchase Rights, may not be sold, pledged, assigned, hypothecated, transferred, or disposed of (each, a "Transfer") in any manner, including through any short position, any "put equivalent position" or any "call equivalent position" (each within the meaning of the rules promulgated under the Exchange Act),  provided, that with the consent of the Administrator, a Holder may Transfer any such award (i) to the Company, (ii) to a Permitted Transferee (as defined below) through a gift or domestic relations order, (iii) to a guardian or executor of the Holder upon such Holder's death or disability or (iv) in connection with a Change of Control or other acquisition transaction involving the Company if, after such transaction, the Option or Stock Purchase Right so Transferred will no longer be outstanding and the Company will no longer be relying on the exemption provided under Rule 12h-1(f) of the Exchange Act, further provided that any transferee under clause (ii) or (iii) above shall not be permitted to make any further Transfers of such Options, Stock Purchase Rights and, prior to exercise, the Shares underlying Options or Stock Purchase Rights (other than in accordance with this Section 11).  Options and Stock Purchase Rights may be exercised, during the lifetime of the Holder, only by the Holder.  Notwithstanding the foregoing, if the Administrator, in its sole discretion, so provides in a Restricted Stock Purchase Agreement, a Holder may Transfer Restricted Stock to any one or more Permitted Transferees, subject to the following terms and conditions: (i) any Restricted
+ 
+13
+
+
+
+
+
+ 
+Stock Transferred to a Permitted Transferee shall not be assignable or Transferable by the Permitted Transferee; (ii) any Restricted Stock which is Transferred to a Permitted Transferee shall continue to be subject to all the terms and conditions of the Restricted Stock as are applicable to the original Holder or as authorized in writing by the Administrator; and (iii) the Holder and the Permitted Transferee shall execute any and all documents required by the Administrator, including, without limitation documents to (A) confirm the status of the transferee as a Permitted Transferee, (B) satisfy any requirements for an exemption for the Transfer under applicable federal and state securities laws and (C) evidence the Transfer.  For purposes of this Section 11, "Permitted Transferee" shall mean, with respect to a Holder, any child, stepchild, grandchild, parents, stepparent, grandparent, spouse, former spouse, sibling, niece, nephew, mother-in-law, father-in-law, son-in-law, daughter-in-law, brother-in-law or sister-in-law, including adoptive relationships, any person sharing the Holder's household (other than a tenant or employee), a trust in which these persons (or the Holder) control more than 50% of the beneficial interest, a foundation in which these persons (or the Holder) control the management of assets, and any other entity in which these persons (or the Holder) own more than fifty percent of the voting interests.
+ 
+12.         No Rights as Stockholders.  Holders shall not be, nor have any of the rights or privileges of, stockholders of the Company in respect of any shares purchasable upon the exercise of any part of an Option unless and until certificates representing such shares have been issued by the Company to such Holders.
+ 
+13.         Stock Purchase Rights.
+ 
+(a)                                  Rights to Purchase.  Stock Purchase Rights may be issued either alone, in addition to, or in tandem with Options granted under the Plan and/or cash awards made outside of the Plan.  After the Administrator determines that it will offer Stock Purchase Rights under the Plan, it shall advise the offeree in writing of the terms, conditions and restrictions related to the offer, including the number of Shares that such person shall be entitled to purchase, the price to be paid, and the time within which such person must accept such offer.  The offer shall be accepted by execution of a Restricted Stock Purchase Agreement in the form determined by the Administrator.
+ 
+(b)                                 Repurchase Right.  Unless the Administrator determines otherwise, the Restricted Stock Purchase Agreement shall grant the Company the right to repurchase Shares acquired upon exercise of a Stock Purchase Right upon the termination of the purchaser's status as a Service Provider for any reason.  The purchase price for Shares repurchased by the Company pursuant to such repurchase right and the rate at which such repurchase right shall lapse shall be determined by the Administrator in its sole discretion, and shall be set forth in the Restricted Stock Purchase Agreement.
+ 
+(c)                                  Other Provisions.  The Restricted Stock Purchase Agreement shall contain such other terms, provisions and conditions not inconsistent with the Plan as may be determined by the Administrator in its sole discretion which may include, without limitation, first refusal rights, co-sale rights, drag-along rights, redemption provisions and/or lock-up provisions.  The issuance of any Shares pursuant to a Stock Purchase Right shall be conditioned upon and subject to the Holder's consent to such terms and conditions and
+ 
+14
+
+
+
+
+
+ 
+execution of such agreements as the Administrator may require pursuant to Section 25 below.
+ 
+(d)                                 Rights as a Shareholder.  Once the Stock Purchase Right is exercised, the purchaser shall have rights equivalent to those of a shareholder and shall be a shareholder when his or her purchase is entered upon the records of the duly authorized transfer agent of the Company.  No adjustment shall be made for a dividend or other right for which the record date is prior to the date the Stock Purchase Right is exercised, except as provided in Section 14 hereof.
+ 
+14.         Adjustments upon Changes in Capitalization, Merger or Asset Sale.
+ 
+(a)                                  In the event that the Administrator determines that any dividend or other distribution (whether in the form of cash, Common Stock, other securities, or other property), recapitalization, reclassification, stock split, reverse stock split, reorganization, merger, consolidation, split-up, spin-off, combination, repurchase, liquidation, dissolution, or sale, transfer, exchange or other disposition of all or substantially all of the assets of the Company, or exchange or other disposition of Common Stock or other securities of the Company, issuance of warrants or other rights to purchase Common Stock or other securities of the Company, or other similar corporate transaction or event affects the Common Stock such that an adjustment becomes appropriate in order to prevent dilution or enlargement of the benefits or potential benefits intended by the Company to be made available under the Plan or with respect to any Option, Stock Purchase Right or Restricted Stock, then the Administrator shall make proportionate adjustments to any or all of the following in order to prevent such dilution or enlargement:
+ 
+(i)                                     the number and kind of shares of Common Stock (or other securities or property) with respect to which Options, Stock Purchase Rights or Restricted Stock may be granted or awarded (including, but not limited to, adjustments of the limitations in Section 3 hereof on the maximum number and kind of shares which may be issued and adjustments of the maximum number of Shares that may be purchased by any Holder in any calendar year pursuant to Section 6(c) hereof);
+ 
+(ii)                                  the number and kind of shares of Common Stock (or other securities or property) subject to outstanding Options, Stock Purchase Rights or Restricted Stock; and
+ 
+(iii)                               the grant or exercise price with respect to any Option or Stock Purchase Right.
+ 
+(b)                                 In the event of any transaction or event described in subsection (a) above, the Administrator, in its sole discretion, and on such terms and conditions as it deems appropriate, either by the terms of the Option, Stock Purchase Right or Restricted Stock or by action taken prior to the occurrence of such transaction or event and either automatically or upon the Holder's request, is hereby authorized to take any one or more of the following actions whenever the Administrator determines that such action is appropriate in order to prevent dilution or enlargement of the benefits or potential benefits intended by the
+ 
+15
+
+
+
+
+
+ 
+Company to be made available under the Plan or with respect to any Option, Stock Purchase Right or Restricted Stock granted or issued under the Plan or to facilitate such transaction or event:
+ 
+(i)                                     To provide for either (A) the purchase of all or any portion of such Option, Stock Purchase Right or Restricted Stock for an amount of cash equal to the amount that could have been obtained upon the exercise of such Option or Stock Purchase Right (or portion thereof) or realization of the Holder's rights had such Option, Stock Purchase Right or Restricted Stock (or portion thereof) been currently exercisable or payable or fully vested or (B) the replacement of such Option, Stock Purchase Right or Restricted Stock (or portion thereof) with other awards, rights or property, including without limitation cash awards, selected by the Administrator in its sole discretion, which replacement awards may be subject to vesting or the lapsing of restrictions, as applicable, on terms no less favorable to the affected Holder than the terms of any Option, Stock Purchase Right or Restricted Stock for which such replacement award is substituted;
+ 
+(ii)                                  To provide that such Option or Stock Purchase Right shall be exercisable as to all or any portion of the shares covered thereby and that some or all shares of such Restricted Stock shall cease to be subject to restrictions, notwithstanding anything to the contrary in the Plan or the provisions of such Option or Stock Purchase Right;
+ 
+(iii)                               To provide that all or any portion of such Option, Stock Purchase Right or Restricted Stock be assumed by the successor or survivor corporation or entity, or a parent or subsidiary thereof, or be substituted for by similar options, rights or awards covering the stock of the successor or survivor corporation or entity, or a parent or subsidiary thereof, with appropriate adjustments as to the number and kind of shares and prices;
+ 
+(iv)                              To make adjustments in the number and type of shares of Common Stock (or other securities or property) subject to outstanding Options, Restricted Stock or Stock Purchase Rights, and/or in the terms and conditions of (including the grant or exercise price), and the criteria included in, outstanding Options, Stock Purchase Rights or Restricted Stock or Options, Stock Purchase Rights or Restricted Stock which may be granted in the future; and
+ 
+(v)                                 To provide that immediately upon the consummation of such event, such Option or Stock Purchase Right shall not be exercisable and shall terminate; provided, that for a period of time prior to such event specified in the sole discretion of the Administrator, such Option or Stock Purchase Right shall be exercisable as to all Shares covered thereby, and the restrictions imposed under an Option Agreement or Restricted Stock Purchase Agreement upon some or all Shares may be terminated and, in the case of Restricted Stock, some or all shares of such Restricted Stock may cease to be subject to repurchase, notwithstanding anything to the contrary in the Plan or the provisions of such Option, Stock Purchase Right or Restricted Stock Purchase Agreement.
+ 
+(c)                                  Subject to Section 3 hereof, the Administrator may, in its sole discretion, include such further provisions and limitations in any Option, Stock Purchase Right, or Restricted Stock as it may deem equitable and in the best interests of the Company.
+ 
+16
+
+
+
+
+
+ 
+(d)                                 If the Company undergoes a Change of Control, then any surviving corporation or entity or acquiring corporation or entity, or affiliate of such corporation or entity, may assume any or all Options, Stock Purchase Rights or Restricted Stock outstanding under the Plan or may substitute comparable stock, cash or other awards (including an award to acquire the same consideration paid to the stockholders in the transaction described in this subsection) for those outstanding under the Plan, which substituted awards may be subject to vesting or the lapsing of restrictions, as applicable, on terms no less favorable to the affected Holder than the terms of any Option, Stock Purchase Right or Restricted Stock for which such new award is substituted.  In the event any surviving corporation or entity or acquiring corporation or entity in a Change of Control, or affiliate of such corporation or entity, does not assume such Options, Stock Purchase Rights or Restricted Stock or does not substitute similar stock, cash or other awards for those outstanding under the Plan, then with respect to (i) Options, Stock Purchase Rights or Restricted Stock held by participants in the Plan whose status as a Service Provider has not terminated prior to such event, the vesting of such Options, Stock Purchase Rights or Restricted Stock (and, if applicable, the time during which such awards may be exercised) shall be accelerated and made fully exercisable and all restrictions thereon shall lapse not later than immediately prior to the closing of the Change of Control (and the Options or Stock Purchase Rights terminated if not exercised prior to the closing of such Change of Control), and (ii) any other Options or Stock Purchase Rights outstanding under the Plan, such Options or Stock Purchase rights shall be terminated if not exercised prior to the closing of the Change of Control.
+ 
+(e)                                  The existence of the Plan, any Option Agreement or Restricted Stock Purchase Agreement and the Options or Stock Purchase Rights granted hereunder shall not affect or restrict in any way the right or power of the Company or the stockholders of the Company to make or authorize any adjustment, recapitalization, reorganization or other change in the Company's capital structure or its business, any merger or consolidation of the Company, any issue of stock or of options, warrants or rights to purchase stock or of bonds, debentures, preferred or prior preference stocks whose rights are superior to or affect the Common Stock or the rights thereof or which are convertible into or exchangeable for Common Stock, or the dissolution or liquidation of the Company, or any sale or transfer of all or any part of its assets or business, or any other corporate act or proceeding, whether of a similar character or otherwise.
+ 
+15.         Time of Granting Options and Stock Purchase Rights.  The date of grant of an Option or Stock Purchase Right shall, for all purposes, be the date on which the Administrator makes the determination granting such Option or Stock Purchase Right, or such other date as is determined by the Administrator.  Notice of the determination shall be given to each Service Provider to whom an Option or Stock Purchase Right is so granted within a reasonable time after the date of such grant.
+ 
+16.         Amendment and Termination of the Plan.
+ 
+(a)                                  Amendment and Termination.  The Board may at any time wholly or partially amend, alter, suspend or terminate the Plan.  However, without approval of the Company's stockholders given within twelve (12) months before or after the action by the
+ 
+17
+
+
+
+
+
+ 
+Board, no action of the Board may, except as provided in Section 14 hereof, increase the limits imposed in Section 3 hereof on the maximum number of Shares which may be issued under the Plan or extend the term of the Plan under Section 7 hereof.
+ 
+(b)                                 Stockholder Approval.  The Board shall obtain stockholder approval of any Plan amendment to the extent necessary to comply with Applicable Laws.
+ 
+(c)                                  Effect of Amendment or Termination.  No amendment, alteration, suspension or termination of the Plan shall impair the rights of any Holder, unless mutually agreed otherwise between the Holder and the Administrator, which agreement must be in writing and signed by the Holder and the Company.  Termination of the Plan shall not affect the Administrator's ability to exercise the powers granted to it hereunder with respect to Options, Stock Purchase Rights or Restricted Stock granted or awarded under the Plan prior to the date of such termination.
+ 
+17.         Stockholder Approval.  The Original Plan, including certain amendments thereto, has previously been approved by the Company's stockholder's and shall remain in effect until the Plan, as amended and restated, is approved by the Company's stockholders.
+ 
+18.         Inability to Obtain Authority.  The inability of the Company to obtain authority from any regulatory body having jurisdiction, which authority is deemed by the Company's counsel to be necessary to the lawful issuance and sale of any Shares hereunder, shall relieve the Company of any liability in respect of the failure to issue or sell such Shares as to which such requisite authority shall not have been obtained.
+ 
+19.         Reservation of Shares.  The Company, during the term of this Plan, shall at all times reserve and keep available such number of Shares as shall be sufficient to satisfy the requirements of the Plan.
+ 
+20.         Information to Holders of Options.  The Company shall provide each Holder who has been granted an Option with the information described in Rules 701(e)(3), (4), and (5) under the Securities Act no less frequently than every six (6) months, provided, that (i) the Company shall have no obligation to provide such information prior to the first date on which the Company, or any Parent or Subsidiary of the Company, relies on Rule 12h-1(f) of the Exchange Act for an exemption from registration under the Exchange Act and (ii) the Company shall have no obligation to provide such information after the earliest to occur of (a) the Public Trading Date, (b) the date on which the Company otherwise becomes subject to registration under the Exchange Act, or (c) the date on which the Company is exempt from registration under the Exchange Act without relying on Rule 12h-1(f) of the Exchange Act.  The financial statements included in such information shall not be more than 180 days old, and the provision of the information contemplated by this Section 20 shall be subject to each such Holder agreeing, in a form acceptable to the Company, to keep the information to be provided pursuant to this Section 20 confidential.  The information required by this Section 20 shall be provided to Holders by either physical or electronic delivery or by written notice to the Holders of the availability of the information on an Internet site that may be password-protected and of any password needed to access the information.  For the avoidance of doubt, if a Holder does not agree to keep the
+ 
+18
+
+
+
+
+
+ 
+information to be provided pursuant to this Section 20 confidential, then the Company may elect not to provide such Holder any information under this Section 20.
+ 
+21.         Repurchase Provisions.  In addition to any rights the Company may have under applicable Restricted Stock Purchase Agreements, the Administrator in its sole discretion may provide that the Company may repurchase Shares acquired upon exercise of an Option or Stock Purchase Right upon the occurrence of certain specified events, including, without limitation, a Holder's termination as a Service Provider, divorce, bankruptcy or insolvency; provided, that any such repurchase right shall be set forth in the applicable Option Agreement or Restricted Stock Purchase Agreement or in such other agreement as the Administrator may determine and, provided further, that to the extent required to comply with Applicable Laws, any such repurchase right set forth in an Option or Stock Purchase Right granted prior to the Public Trading Date shall be upon the following terms: if the repurchase option gives the Company the right to repurchase the shares upon termination as a Service Provider at not less than the Fair Market Value of the shares to be purchased on the date of termination of status as a Service Provider, then (A) the right to repurchase shall be exercised for cash or cancellation of purchase money indebtedness for the shares within six months after termination of status as a Service Provider (or in the case of shares issued upon exercise of Options or Stock Purchase Rights after such date of termination, within six months after the date of the exercise), and (B) the right terminates when the shares become publicly traded.
+ 
+22.         Participant Representations.  The Company may require a Plan participant, as a condition to the grant or exercise of, or acquisition of stock under, any Option or Stock Purchase Right, (i) to give written representations satisfactory to the Company as to the participant's knowledge and experience in financial and business matters, and/or to employ a purchaser representative reasonably satisfactory to the Company who is knowledgeable and experienced in financial and business matters, and to give written representations satisfactory to the Company that he or she is capable of evaluating, alone or together with the purchaser representative, the merits and risks of acquiring or exercising the Option or Stock Purchase Right; (ii) to give written representations satisfactory to the Company stating that the participant is acquiring the stock subject to the Option or Stock Purchase Right for the participant's own account and not with any present intention of selling or otherwise distributing the stock; and (iii) to give such other written representations as are deemed necessary or appropriate by the Company and its counsel.  The foregoing requirements, and any representations given pursuant to such requirements, shall be inoperative if (A) the issuance of the shares upon the exercise or acquisition of stock under the applicable Option or Stock Purchase Right has been registered under a then currently effective registration statement under the Securities Act or (B) as to any particular requirement, a determination is made by counsel for the Company that such requirement need not be met in the circumstances under the then applicable securities laws.  The Company may, upon advice of counsel to the Company, place legends on stock certificates issued under the Plan as such counsel deems necessary or appropriate in order to comply with applicable securities laws, including, but not limited to, legends restricting the transfer of the stock.
+ 
+23.         Code Section 409A.  To the extent applicable, the Plan and award agreements shall be interpreted in accordance with Section 409A of the Code and Department of Treasury regulations and other interpretive guidance issued thereunder, including without limitation any
+ 
+19
+
+
+
+
+
+ 
+such regulations or other guidance that may be issued after the effective date of the Plan.  Notwithstanding any provision of the Plan to the contrary, in the event that following the effective date of the Plan the Administrator determines that any award may be subject to Section 409A of the Code and related Department of Treasury guidance (including such Department of Treasury guidance as may be issued after the effective date of the Plan), the Administrator may adopt such amendments to the Plan and the applicable award agreement or adopt other policies and procedures (including amendments, policies and procedures with retroactive effect), or take any other actions, that the Administrator determines are necessary or appropriate to (a) exempt the award from Section 409A of the Code and/or preserve the intended tax treatment of the benefits provided with respect to the award, or (b) comply with the requirements of Section 409A of the Code and related Department of Treasury guidance.
+ 
+24.         Governing Law.  The validity and enforceability of this Plan shall be governed by and construed in accordance with the laws of the State of California without regard to otherwise governing principles of conflicts of law.
+ 
+25.         Restrictions on Shares.  Shares purchased upon the exercise of an Option or Stock Purchase Right shall be subject to such terms and conditions as the Administrator shall determine in its sole discretion, including, without limitation, restrictions on the transferability of Shares, the right of the Company to repurchase Shares, the right of the Company to require that Shares be transferred in the event of certain transactions, a right of first refusal in favor of the Company with respect to permitted transfers of Shares, tag-along rights, bring-along rights, redemption and co-sale rights and voting requirements.  Such terms and conditions may, in the Administrator's sole discretion, be contained in the applicable Option Agreement, Restricted Stock Purchase Agreement, Exercise Notice, Stock Restriction Agreement, Stockholders Voting Agreement or in such other agreement as the Administrator shall determine, in each case in a form determined by the Administrator in its sole discretion.  The issuance of such Shares shall be conditioned on the Holder's consent to such terms and conditions and the Holder's entering into such agreement or agreements.
+ 
+26.         Lock-Up Agreement.  Each Holder agrees, if so requested by the Company and an underwriter of shares of Common Stock in connection with any public offering of the Company, not to directly or indirectly offer, sell, contract to sell, sell any option or contract to purchase, purchase any option or contract to sell, grant any option, right or warrant for the sale of or otherwise dispose of or transfer any shares held by it for such period, not to exceed one hundred eighty (180) days following the effective date of the relevant registration statement filed under the Securities Act in connection with the Company's initial public offering of Common Stock or ninety (90) days following the effective date of the relevant registration statement filed under the Securities Act in connection with any other public offering of Common Stock, in each case as such underwriter shall specify reasonably and in good faith.
+ 
+27. Severability.  If any provision of this Plan shall be held to be illegal, invalid or unenforceable under any applicable law, then such contravention or invalidity shall not invalidate the entire Plan and the remainder of the provisions shall remain in full force and effect and in no way shall be affected, impaired or invalidated.  Such defective provision shall be deemed to be modified to the extent necessary to render it legal, valid and enforceable, and if no
+ 
+20
+
+
+
+
+
+ 
+such modification shall render it legal, valid and enforceable, then this Plan shall be construed as if not containing the provision held to be invalid.
+ 
+[REMAINDER OF PAGE INTENTIONALLY LEFT BLANK]
+ 
+21
+
+
+
+
+
+ 
+*                                         *                                         *
+ 
+I hereby certify that the Plan was duly adopted by the Board of Directors of Demand Media, Inc. on June 12, 2008.
+ 
+Executed at Santa Monica, California on this 3 day of July, 2008.
+ 
+
+
+
+ 
+
+
+By:
+
+
+/s/ Richard Rosenblatt
+
+
+
+
+ 
+
+
+ 
+
+
+Name: Richard Rosenblatt
+
+
+
+
+ 
+
+
+ 
+
+
+Title: Chairman and CEO
+
+
+
+ 
+*                                         *                                         *
+ 
+I hereby certify that the foregoing Plan was approved by the stockholders of Demand Media, Inc. on June 26 2008.
+ 
+Executed at Santa Monica, California on this 3 day of July, 2008.
+ 
+
+
+
+ 
+
+
+By:
+
+
+/s/ Shawn Colo
+
+
+
+
+ 
+
+
+ 
+
+
+Name: Shawn Colo
+
+
+
+
+ 
+
+
+ 
+
+
+Title: Secretary
